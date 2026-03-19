@@ -129,14 +129,6 @@ Social media creatives designed during my internship — content planned for Ins
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=U186&show_icons=true&theme=default&hide_border=true" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=U186&layout=compact&theme=default&hide_border=true" height="150" />
-</p>
-
----
 
 ## 📬 Get in Touch
 
